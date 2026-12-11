@@ -86,3 +86,4 @@ Community forum: https://erolabs-mod-pc.forumotion.com/f1-cherry-tale-hack
 ## Keywords
 
 *cherry tale mod, cherry tale mod download, cherry tale erolabs, cherry tale unlocked, cherry tale full version, cherry tale mod menu, cherry tale 2026 download, cherry tale mod pc, cherry tale browser, cherry tale hack, cherry tale unlock, cherry tale resources*
+ 
